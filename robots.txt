@@ -1,0 +1,21 @@
+# Crawlers read this file only at the root of a host, so it needs an own domain.
+# Search engines are not blocked: they have to read a page to see its noindex tag.
+
+# AI training: blocked everywhere
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: CCBot
+Disallow: /
+
+# AI live search and requests by users: blocked for pages with personal data
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Disallow: /privacy/
+Disallow: /de/privacy/
+Disallow: /imprint/
+Disallow: /de/imprint/
